@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import grbPerusica from './assets/Perui_-grb-.png'
+import vatrogasniLogo from './assets/logo.png'
 
 const initialForm = {
   imePrezime: '',
@@ -83,8 +85,12 @@ function App() {
       <div className="bubble bubble-three" />
 
       <section className="order-card" aria-labelledby="page-title">
-        <div className="brand-mark">
-          <DropletIcon />
+        <div className="brand-row" aria-label="Općina Perušić i Dobrovoljno vatrogasno društvo Perušić">
+          <img className="partner-mark partner-mark-grb" src={grbPerusica} alt="Grb Općine Perušić" />
+          <div className="brand-mark" aria-hidden="true">
+            <DropletIcon />
+          </div>
+          <img className="partner-mark partner-mark-logo" src={vatrogasniLogo} alt="Logo Dobrovoljnog vatrogasnog društva Perušić" />
         </div>
 
         <div className="intro">

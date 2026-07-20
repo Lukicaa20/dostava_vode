@@ -72,11 +72,33 @@ input {
   backdrop-filter: blur(16px);
 }
 
+.brand-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  min-height: 92px;
+  margin-bottom: 20px;
+  align-items: center;
+  gap: 22px;
+}
+
+.partner-mark {
+  display: block;
+  width: auto;
+  max-width: 86px;
+  height: 88px;
+  justify-self: center;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 8px rgba(23, 52, 77, 0.12));
+}
+
+.partner-mark-logo {
+  height: 92px;
+}
+
 .brand-mark {
   display: grid;
   width: 70px;
   height: 70px;
-  margin: 0 auto 22px;
   place-items: center;
   border-radius: 22px;
   color: #fff;
@@ -305,11 +327,25 @@ button:focus-visible {
   .brand-mark {
     width: 60px;
     height: 60px;
-    margin-bottom: 17px;
   }
 
   .brand-mark svg {
     width: 36px;
+  }
+
+  .brand-row {
+    min-height: 76px;
+    margin-bottom: 17px;
+    gap: 11px;
+  }
+
+  .partner-mark {
+    max-width: 66px;
+    height: 70px;
+  }
+
+  .partner-mark-logo {
+    height: 74px;
   }
 
   .intro {
